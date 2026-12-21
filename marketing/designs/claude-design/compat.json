@@ -1,0 +1,118 @@
+{
+  "v": 1,
+  "mode": "omelette",
+  "root": "project/",
+  "title": "Homepage weiterarbeiten",
+  "entry": "Ni-To-Dojo-Visitenkarte.dc.html",
+  "pages": [
+    {
+      "path": "Ni-To-Dojo-Visitenkarte.dc.html",
+      "title": "Ni-To-Dojo-Visitenkarte",
+      "kind": "page"
+    },
+    {
+      "path": "Ni-To-Dojo-Flyer-Frauen.dc.html",
+      "title": "Ni-To-Dojo-Flyer-Frauen",
+      "kind": "page"
+    },
+    {
+      "path": "Ni-To-Dojo-Plakat-A4.dc.html",
+      "title": "Ni-To-Dojo-Plakat-A4",
+      "kind": "page"
+    },
+    {
+      "path": "Ni-To-Dojo-Anzeige-Programmheft.dc.html",
+      "title": "Ni-To-Dojo-Anzeige-Programmheft",
+      "kind": "page"
+    },
+    {
+      "path": "Ni-To-Dojo-Flyer.dc.html",
+      "title": "Ni-To-Dojo-Flyer",
+      "kind": "page"
+    },
+    {
+      "path": "Canvas-3.dc.html",
+      "title": "Canvas-3",
+      "kind": "page"
+    },
+    {
+      "path": "Canvas-2.dc.html",
+      "title": "Canvas-2",
+      "kind": "page"
+    },
+    {
+      "path": "Canvas.dc.html",
+      "title": "Canvas",
+      "kind": "page"
+    },
+    {
+      "path": "Ni-To-Dojo-standalone.dc.html",
+      "title": "Ni-To-Dojo-standalone",
+      "kind": "page"
+    },
+    {
+      "path": "Ni-To-Dojo.dc.html",
+      "title": "Ni-To-Dojo",
+      "kind": "page"
+    },
+    {
+      "path": "Ni-To-Dojo-Style-Guide-standalone.dc.html",
+      "title": "Ni-To-Dojo-Style-Guide-standalone",
+      "kind": "page"
+    },
+    {
+      "path": "Ni-To-Dojo-Style-Guide.dc.html",
+      "title": "Ni-To-Dojo-Style-Guide",
+      "kind": "page"
+    },
+    {
+      "path": "scraps/extracted-template.html",
+      "title": "extracted-template",
+      "kind": "page"
+    },
+    {
+      "path": "uploads/Ni-To-Dojo Final (standalone) 1.html",
+      "title": "Bundled Page",
+      "kind": "plain"
+    },
+    {
+      "path": "uploads/nito-dojo-source.html",
+      "title": "Bundled Page",
+      "kind": "plain"
+    }
+  ],
+  "migratorVersion": "artifact-migrator (claude-design-backend ed667f7ac9c1)",
+  "createdAt": "2026-11-16T12:27:28.875Z",
+  "source": {
+    "v": 1,
+    "app": "claude-design",
+    "url": "https://claude.ai/design/p/ca768701-690e-496d-99fc-247e5aa32033",
+    "projectId": "ca768701-690e-496d-99fc-247e5aa32033",
+    "exportedAt": "2026-11-16T12:27:28.875Z"
+  },
+  "report": {
+    "itemsVersion": 2,
+    "pages": {
+      "total": 16,
+      "ok": 14,
+      "partial": 0,
+      "notMigrated": 2
+    },
+    "items": [
+      {
+        "kind": "page_not_migrated",
+        "path": "Ni-To-Dojo-Bad-Reichenhall.html",
+        "text": "25.0 MB — larger than 20.0 MB, the most an artifact keeps for one file; it is a packed page, a single-file copy of a page: use the page it was copied from, if the project still has it",
+        "bound": "file_size"
+      },
+      {
+        "kind": "page_not_migrated",
+        "path": "Ni-To-Dojo-Style-Guide.html",
+        "text": "24.4 MB — larger than 20.0 MB, the most an artifact keeps for one file; it is a packed page, a single-file copy of a page: use the page it was copied from, if the project still has it",
+        "bound": "file_size"
+      }
+    ],
+    "truncated": 0,
+    "truncatedLeftOut": 0
+  }
+}
