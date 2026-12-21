@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+<link href="https://fonts.googleapis.com/css2?family=Shippori+Mincho:wght@500;600;700&family=Zen+Antique&family=Zen+Kaku+Gothic+New:wght@400;500;700&display=swap" rel="stylesheet">
+<script src="./doc-page.js"></script>
+<style>doc-page:not(:defined){visibility:hidden} a{color:#c9a24b;text-decoration:none} a:hover{color:#dcb75f}</style>
+</helmet>
+
+<doc-page width="85mm" height="55mm">
+
+  <section class="page" data-screen-label="Vorderseite" style="background:#0e0e11; color:#e9e4da; display:flex; align-items:center; justify-content:center; gap:4mm; padding:0 5mm; position:relative;">
+    <img src="assets/nito-dojo-logo.png" alt="Ni-Tō-Dōjō Logo" style="width:27mm; height:27mm; flex:none; border-radius:50%; object-fit:cover; display:block;">
+    <div>
+      <div style="font-family:'Shippori Mincho',serif; font-weight:600; font-size:13pt; letter-spacing:.06em; line-height:1.2;">Ni-Tō-Dōjō</div>
+      <div style="font-family:'Shippori Mincho',serif; font-size:6pt; letter-spacing:.2em; text-transform:uppercase; color:#c9a24b; margin-top:2mm; white-space:nowrap;">Bad Reichenhall</div>
+      <div style="font-family:'Zen Kaku Gothic New',sans-serif; font-size:6.5pt; color:#b9b3a8; margin-top:2mm;">Bujinkan Budō Taijutsu</div>
+    </div>
+  </section>
+
+  <section class="page" data-screen-label="Rückseite" style="background:#0e0e11; color:#e9e4da; font-family:'Zen Kaku Gothic New',sans-serif; padding:5mm 5.5mm; display:flex; flex-direction:column; justify-content:space-between;">
+    <div style="font-family:'Shippori Mincho',serif; font-size:6pt; letter-spacing:.35em; text-transform:uppercase; color:#c9a24b;">Trainingszeiten</div>
+    <div style="display:grid; grid-template-columns:1fr 1fr; gap:3mm;">
+      <div>
+        <div style="font-family:'Shippori Mincho',serif; font-weight:600; font-size:8.5pt; color:#c9a24b;">Montag</div>
+        <div style="font-size:7.5pt; margin:0.5mm 0 1mm;">18:30 – 21:00 Uhr</div>
+        <div style="font-size:6pt; color:#9a948a; line-height:1.45;">Sporthalle SFZ St. Zeno<br/>Salzburger Straße 33</div>
+      </div>
+      <div>
+        <div style="font-family:'Shippori Mincho',serif; font-weight:600; font-size:8.5pt; color:#c9a24b;">Mittwoch</div>
+        <div style="font-size:7.5pt; margin:0.5mm 0 1mm;">19:00 – 21:30 Uhr</div>
+        <div style="font-size:6pt; color:#9a948a; line-height:1.45;">Mehrzweckhalle Karlstein<br/>Schmalschlägerstraße 5</div>
+      </div>
+    </div>
+    <div style="border-top:0.3mm solid rgba(233,228,218,0.18); padding-top:2.5mm; display:flex; justify-content:space-between; align-items:flex-end; gap:3mm; font-size:6.5pt; line-height:1.5;">
+      <div>
+        <div>training@ni-to-dojo.de</div>
+        <div>WhatsApp: +49 (0) 160-97769914</div>
+      </div>
+      <img src="assets/qr-code-gold.jpg" alt="QR-Code" style="width:14mm; height:14mm; display:block; border-radius:0.6mm;">
+    </div>
+  </section>
+
+</doc-page>
+</x-dc>
+<script type="text/x-dc" data-dc-script>
+class Component extends DCLogic {
+  componentDidMount() {
+    this.fit = () => {
+      const d = document.querySelector('doc-page');
+      if (!d) return;
+      d.style.zoom = Math.max(1, Math.min(2.5, (window.innerWidth - 40) / 322));
+    };
+    this.fit();
+    window.addEventListener('resize', this.fit);
+    this.mql = window.matchMedia('print');
+    this.onPrint = e => { const d = document.querySelector('doc-page'); if (d) e.matches ? (d.style.zoom = '') : this.fit(); };
+    this.mql.addEventListener('change', this.onPrint);
+  }
+  componentWillUnmount() {
+    window.removeEventListener('resize', this.fit);
+    this.mql && this.mql.removeEventListener('change', this.onPrint);
+  }
+  renderVals() { return {}; }
+}
+</script>
+</body>
+</html>
